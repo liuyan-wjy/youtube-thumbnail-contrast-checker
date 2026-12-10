@@ -5,13 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>YouTube #0f0f0f Dark Mode Thumbnail Contrast &amp; Safe-Zone Reference</title>
   <meta name="description" content="Open-source MIT reference for YouTube #0f0f0f dark-mode thumbnail luminance contrast and bottom-right duration safe zones, companion to TestThumbnail." />
+  <link rel="canonical" href="https://liuyan-wjy.github.io/youtube-thumbnail-contrast-checker/" />
   <style>
     body { font-family: system-ui, -apple-system, sans-serif; background: #0f0f0f; color: #f1f1f1; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.65; }
     h1, h2 { color: #fff; }
     a { color: #3ea6ff; }
-    code { background: #222; padding: 2px 6px; border-radius: 4px; }
+    li { margin: 6px 0; }
+    li a { display: inline-block; padding: 12px 0; }
+    code { overflow-wrap: anywhere; background: #222; padding: 2px 6px; border-radius: 4px; }
     .card { background: #181818; border: 1px solid #2d2d2d; border-radius: 12px; padding: 20px; margin: 20px 0; }
-    table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table { width: 100%; min-width: 520px; border-collapse: collapse; margin-top: 12px; }
     th, td { border: 1px solid #2d2d2d; padding: 10px; text-align: left; }
     th { background: #202020; }
   </style>
@@ -31,6 +35,7 @@
   </div>
 
   <h2>Safe-Zone &amp; Contrast Benchmarks</h2>
+  <div class="table-wrap">
   <table>
     <thead>
       <tr><th>Surface</th><th>Render Aspect</th><th>Primary Hazard</th><th>Recommended Margin</th></tr>
@@ -41,5 +46,6 @@
       <tr><td>Watch Next Sidebar</td><td>16:9 (168px wide)</td><td>Small headline legibility</td><td>3–4 words max, heavy weight</td></tr>
     </tbody>
   </table>
+  </div>
 </body>
 </html>
